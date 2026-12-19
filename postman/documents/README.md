@@ -2,6 +2,9 @@
 
 **TASKFLOW**, saha operasyonları, üretim hatları ve vardiya değişimleri sırasında iş emirlerinin oluşturulmasını, takip edilmesini, filtrelenmesini ve vardiya kapanış/devir özetlerinin alınmasını sağlayan **Node.js** ve **Express.js** tabanlı bir REST API projesidir.
 
+## Dokümantasyon ve Postman Kanıtları
+
+* Proje tanıtım dokümanı ve API testlerine ait Postman ekran görüntüleri `postman/documents/` klasörü altında toplanmıştır (teslim formundaki düzenleme bağlantısı üzerinden de paylaşılmaktadır).
 ---
 
 ## Özellikler
@@ -24,6 +27,8 @@ TASKFLOW/
 ├── app.js
 ├── package.json
 ├── README.md
+├── postman/
+│   └── documents/
 └── src/
     ├── controllers/
     │   └── taskController.js
